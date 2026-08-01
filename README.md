@@ -1,0 +1,1 @@
+# nature_chibi_hand_treasure_hunt_readable
